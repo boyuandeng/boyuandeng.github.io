@@ -1,0 +1,48 @@
+# Display order on the homepage. Keep existing anchors stable for shared links.
+# "media" names an MP4 and a WebP poster in assets/harbor/. Omit "paper" until public.
+- anchor: "SAEL"
+  title: "Symmetry-Aware Effective Learning for Humanoid Locomotion Under Concurrent Actuator Failures"
+  authors: "Boyuan Deng, Yinghao Gao, Yangwei You, and Zebang Zhang"
+  status: "Under review"
+  summary: "Xiaomi Ultron keeps walking and turning after multiple actuator failures. The policy uses motion history without explicit fault labels."
+  project: "https://boyuandeng.github.io/SAEL_Humanoid_Locomotion_Under_Concurrent_Actuator_Failures/"
+  media: "sael"
+  shape: "tall"
+
+- anchor: "PPLJointFaliure"
+  title: "Pushing the Physical Limits: Extreme Quadrupedal Fall Recovery Under Multi-Joint Failures"
+  authors: "Boyuan Deng, Weijie Wang, and Nikolaos Tsagarakis"
+  status: "IEEE RA-L · Accepted"
+  highlight: true
+  summary: "A quadruped learns to stand up after a fall by finding a stable pose when several joints are locked or unpowered."
+  project: "https://boyuandeng.github.io/PPL-ExtremeJointFaliures/"
+  media: "ppl"
+  shape: "recovery"
+
+- anchor: "L2RFLAT"
+  title: "Learning to Recover: Dynamic Reward Shaping with Wheel-Leg Coordination for Fallen Robots"
+  authors: "Boyuan Deng, Luca Rossini, Jin Wang, Weijie Wang, and Nikolaos Tsagarakis"
+  status: "arXiv"
+  summary: "A wheeled quadruped learns to coordinate its wheels and legs to get back on its feet while reducing joint effort."
+  project: "https://boyuandeng.github.io/L2R-WheelLegCoordination/"
+  paper: "https://arxiv.org/abs/2506.05516"
+  media: "l2r"
+
+- anchor: "TGNonFlat"
+  title: "Teacher-Guided Terrain-Aware Learning for Recovery of Quadruped Robots"
+  authors: "Boyuan Deng, Xu Yang, Yilin Mo, and Nikolaos Tsagarakis"
+  status: "IEEE RA-L"
+  summary: "A teacher policy guides training on uneven terrain. At deployment, the quadruped can stand up using only proprioceptive feedback."
+  project: "https://boyuandeng.github.io/TAFR-TeacherGuidedFramework/"
+  paper: "https://ieeexplore.ieee.org/document/11495090"
+  media: "tafr"
+
+- anchor: "INTENTION"
+  title: "INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM"
+  authors: "Jin Wang, Weijie Wang, Boyuan Deng, Heng Zhang, Rui Dai, and Nikos Tsagarakis"
+  status: "HUMANOIDS 2025 · Oral"
+  highlight: true
+  summary: "A humanoid combines a vision-language model with memories of physical interactions to choose how to move when handling objects."
+  project: "https://robo-intention.github.io/"
+  paper: "https://arxiv.org/abs/2508.04931"
+  media: "intention"
