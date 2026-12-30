@@ -36,6 +36,7 @@
   project: "https://boyuandeng.github.io/L2R-WheelLegCoordination/"
   paper: "https://arxiv.org/abs/2506.05516"
   media: "l2r"
+  media_version: "b31b778"
 
 - anchor: "INTENTION"
   title: "INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM"

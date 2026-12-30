@@ -1,9 +1,10 @@
 {% assign pub = include.publication %}
+{% capture media_suffix %}{% if pub.media_version %}?v={{ pub.media_version | url_encode }}{% endif %}{% endcapture %}
 <article id="{{ pub.anchor }}">
   <a class="clip{% if pub.shape %} {{ pub.shape }}{% endif %}" href="{{ pub.project | escape }}"
      aria-label="View project — {{ pub.title | escape }}">
     <video playsinline muted loop preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"
-           poster="/assets/harbor/{{ pub.media }}.webp" data-src="/assets/harbor/{{ pub.media }}.mp4"></video>
+           poster="/assets/harbor/{{ pub.media }}.webp{{ media_suffix }}" data-src="/assets/harbor/{{ pub.media }}.mp4{{ media_suffix }}"></video>
   </a>
   <div class="details">
     <h3><a href="{{ pub.project | escape }}">{{ pub.title | escape }}</a></h3>
