@@ -19,15 +19,6 @@
   media: "ppl"
   shape: "recovery"
 
-- anchor: "L2RFLAT"
-  title: "Learning to Recover: Dynamic Reward Shaping with Wheel-Leg Coordination for Fallen Robots"
-  authors: "Boyuan Deng, Luca Rossini, Jin Wang, Weijie Wang, and Nikolaos Tsagarakis"
-  status: "arXiv"
-  summary: "A wheeled quadruped learns to coordinate its wheels and legs to get back on its feet while reducing joint effort."
-  project: "https://boyuandeng.github.io/L2R-WheelLegCoordination/"
-  paper: "https://arxiv.org/abs/2506.05516"
-  media: "l2r"
-
 - anchor: "TGNonFlat"
   title: "Teacher-Guided Terrain-Aware Learning for Recovery of Quadruped Robots"
   authors: "Boyuan Deng, Xu Yang, Yilin Mo, and Nikolaos Tsagarakis"
@@ -36,6 +27,15 @@
   project: "https://boyuandeng.github.io/TAFR-TeacherGuidedFramework/"
   paper: "https://ieeexplore.ieee.org/document/11495090"
   media: "tafr"
+
+- anchor: "L2RFLAT"
+  title: "Learning to Recover: Dynamic Reward Shaping with Wheel-Leg Coordination for Fallen Robots"
+  authors: "Boyuan Deng, Luca Rossini, Jin Wang, Weijie Wang, and Nikolaos Tsagarakis"
+  status: "arXiv"
+  summary: "A wheeled quadruped learns to coordinate its wheels and legs to get back on its feet while reducing joint effort."
+  project: "https://boyuandeng.github.io/L2R-WheelLegCoordination/"
+  paper: "https://arxiv.org/abs/2506.05516"
+  media: "l2r"
 
 - anchor: "INTENTION"
   title: "INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM"
