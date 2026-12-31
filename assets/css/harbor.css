@@ -402,6 +402,11 @@ h3 a:hover {
   width: max-content;
 }
 
+.visit:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
 .links {
   gap: 20px;
   flex-wrap: wrap;

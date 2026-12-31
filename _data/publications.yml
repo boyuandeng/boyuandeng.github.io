@@ -29,12 +29,11 @@
   media: "tafr"
 
 - anchor: "L2RFLAT"
-  title: "Learning to Recover: Dynamic Reward Shaping with Wheel-Leg Coordination for Fallen Robots"
-  authors: "Boyuan Deng, Luca Rossini, Jin Wang, Weijie Wang, and Nikolaos Tsagarakis"
-  status: "arXiv"
+  title: "Robust Fall Recovery for Wheeled-Legged Robots via Curriculum-Guided Dynamic Reward Shaping"
+  status: "Under review"
   summary: "A wheeled quadruped learns to coordinate its wheels and legs to get back on its feet while reducing joint effort."
   project: "https://boyuandeng.github.io/L2R-WheelLegCoordination/"
-  paper: "https://arxiv.org/abs/2506.05516"
+  paper_pending: true
   media: "l2r"
   media_version: "b31b778"
 
